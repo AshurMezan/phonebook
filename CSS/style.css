@@ -1,0 +1,53 @@
+html {
+    scroll-behavior: smooth; /* Плавный скролл для всей страницы */
+}
+body { background-color: #f8f9fa; }
+.container { margin-top: 50px; }
+h1 { text-align: center; margin-bottom: 30px; color: #343a40; }
+.custom-height {
+    height: 60px;
+}
+
+#dropZone {
+    border: 3px dashed #ccc;
+    border-radius: 12px;
+    padding: 40px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background-color: #f8f9fa;
+    margin-bottom: 20px;
+}
+#dropZone.dragover {
+    border-color: #0d6efd;
+    background-color: #e3f2fd;
+    box-shadow: 0 0 15px rgba(13, 110, 253, 0.3);
+}
+#dropZone i { font-size: 48px; color: #6c757d; }
+#fileName { margin-top: 15px; font-weight: bold; color: #198754; }
+#uploadStatus { margin-top: 15px; min-height: 24px; }
+
+.btn.active {
+    background-color: #0d6efd !important;
+    border-color: #0b5ed7 !important;
+    color: white !important;
+}
+
+/*Стили для кнопки "поднять вверх"*/
+#back-to-top {
+    width: 60px;
+    height: 60px;
+    font-size: 1.5rem;
+    line-height: 1;
+    opacity: 0.9;
+    transition: all 0.3s ease;
+}
+
+#back-to-top:hover {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+#back-to-top.show {
+    display: block !important;
+}
